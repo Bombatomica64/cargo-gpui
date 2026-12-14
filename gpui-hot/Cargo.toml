@@ -9,8 +9,8 @@ description = "App side of `cargo gpui dev`: Subsecond hot patching and reload s
 
 [dependencies]
 gpui-hot-macros = { path = "../gpui-hot-macros" }
-# Only `gpui::App` is used, which every 0.3 snapshot has; a range lets apps pick theirs.
-gpui = { package = "gpui-pre", version = ">=0.3.8, <0.4", default-features = false }
+# Official GPUI. Only `gpui::App` is used, so any 0.3 release does.
+gpui = { version = "0.3", default-features = false }
 subsecond = "0.7.10"
 anyhow = "1"
 log = "0.4"

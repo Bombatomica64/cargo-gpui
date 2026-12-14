@@ -72,8 +72,8 @@ gpui_hot::remember("screen", Some("Buttons")); // a reload passes `--es screen B
 The debug Activity must load `files/dev/lib<crate>.so` when it exists. For a
 host-driven Activity (`gpui_mobile::android::host`), gpui-mobile's
 `GpuiLibraryLoader.load(this, "<crate>")` does it (in the example project's
-Java helpers). `gpui-hot` pins `gpui-pre =0.3.8`, the version gpui-mobile and
-GPUI Kit use.
+Java helpers). `gpui-hot` uses official `gpui` 0.3, as GPUI
+Kit 1.0 does; apps still on `gpui-pre` stay on commit `db2b1ab`.
 
 Limits (details in the plan, A1): statics of the app crate restart from their
 initial values in each patch, so keep process state in a dependency crate or
